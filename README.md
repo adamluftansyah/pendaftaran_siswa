@@ -1,1 +1,1 @@
-# pendaftaran_siswa
+# siswa-pendaftaran
